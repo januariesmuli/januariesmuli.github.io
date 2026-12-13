@@ -374,4 +374,4 @@ ICT Director | Web Developer | Systems Developer | Cyber Shujaa Security Analyst
 Built. Broken. Secured. Repeated. • Professional Write-ups
 </p>
 
-</div> only remove minutes and easy don't change or remove anything else
+</div>
