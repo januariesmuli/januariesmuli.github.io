@@ -1334,3 +1334,40 @@ body:has(.portfolio-home) .page__share {
   </footer>
 
 </div>
+/* FIX: REMOVE RIGHT-SIDE EMPTY SPACE */
+body:has(.portfolio-home) {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+body:has(.portfolio-home) #main,
+body:has(.portfolio-home) .initial-content,
+body:has(.portfolio-home) .page,
+body:has(.portfolio-home) .page__inner-wrap,
+body:has(.portfolio-home) .page__content,
+body:has(.portfolio-home) .archive,
+body:has(.portfolio-home) .page__footer {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  float: none !important;
+}
+
+body:has(.portfolio-home) .page {
+  display: block !important;
+}
+
+body:has(.portfolio-home) .page__inner-wrap {
+  display: block !important;
+}
+
+body:has(.portfolio-home) .portfolio-home {
+  width: 100vw !important;
+  max-width: 100vw !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+}
