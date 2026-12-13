@@ -4,6 +4,8 @@ main:
     url: /
   - title: "Resume"
     url: /resume/
+     - title: "Certifications & Education"
+    url: /Certifications & Education/
   - title: "Projects"
     url: /projects/
   - title: "Labs"
