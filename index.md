@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: "Home"
@@ -539,52 +538,6 @@ body:has(.portfolio-home) .page__share {
   transform: translateY(-3px);
 }
 
-/* PROFESSIONAL SOFT SKILLS */
-
-.portfolio-home .soft-skills-section {
-  background: var(--pm-light);
-}
-
-.portfolio-home .soft-skills-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-}
-
-.portfolio-home .soft-skill-card {
-  background: white;
-  border: 1px solid #e5ece6;
-  border-radius: 13px;
-  padding: 25px 22px;
-  box-shadow: 0 8px 25px rgba(0,0,0,.035);
-  transition: .3s ease;
-  border-bottom: 4px solid transparent;
-}
-
-.portfolio-home .soft-skill-card:hover {
-  transform: translateY(-7px);
-  border-bottom-color: var(--pm-gold);
-  box-shadow: 0 17px 35px rgba(2,65,21,.10);
-}
-
-.portfolio-home .soft-skill-card .symbol {
-  font-size: 27px;
-  margin-bottom: 13px;
-}
-
-.portfolio-home .soft-skill-card h3 {
-  color: var(--pm-green);
-  font-size: 16px;
-  margin: 0 0 10px;
-}
-
-.portfolio-home .soft-skill-card p {
-  color: var(--pm-muted);
-  font-size: 13px;
-  line-height: 1.8;
-  margin: 0;
-}
-
 /* PROJECTS */
 
 .portfolio-home .projects-section {
@@ -818,10 +771,6 @@ body:has(.portfolio-home) .page__share {
   .portfolio-home .expertise-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
-  .portfolio-home .soft-skills-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
 }
 
 @media (max-width: 650px) {
@@ -883,10 +832,6 @@ body:has(.portfolio-home) .page__share {
   }
 
   .portfolio-home .expertise-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .portfolio-home .soft-skills-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1124,67 +1069,6 @@ body:has(.portfolio-home) .page__share {
     </div>
   </section>
 
-  <!-- PROFESSIONAL SOFT SKILLS -->
-  <section class="section-wrap soft-skills-section">
-    <div class="section-heading">
-      <span>Professional Strengths</span>
-      <h2>Professional Soft Skills</h2>
-      <p>Interpersonal, leadership and organisational abilities that support effective teamwork and professional service delivery.</p>
-    </div>
-
-    <div class="soft-skills-grid">
-
-      <div class="soft-skill-card">
-        <div class="symbol">💬</div>
-        <h3>Communication Skills</h3>
-        <p>Communicating clearly and professionally with colleagues, clients and stakeholders, both verbally and in writing.</p>
-      </div>
-
-      <div class="soft-skill-card">
-        <div class="symbol">🤝</div>
-        <h3>Teamwork & Collaboration</h3>
-        <p>Working effectively with colleagues, sharing knowledge and contributing towards common organisational goals.</p>
-      </div>
-
-      <div class="soft-skill-card">
-        <div class="symbol">🧠</div>
-        <h3>Emotional Intelligence</h3>
-        <p>Demonstrating self-awareness, empathy, patience and professionalism when handling workplace interactions and challenges.</p>
-      </div>
-
-      <div class="soft-skill-card">
-        <div class="symbol">🏢</div>
-        <h3>Management Communication</h3>
-        <p>Providing clear updates, presenting technical information and communicating effectively with management and leadership.</p>
-      </div>
-
-      <div class="soft-skill-card">
-        <div class="symbol">💡</div>
-        <h3>Critical Thinking & Problem-Solving</h3>
-        <p>Analysing challenges, evaluating possible solutions and making informed decisions to resolve problems effectively.</p>
-      </div>
-
-      <div class="soft-skill-card">
-        <div class="symbol">💰</div>
-        <h3>Financial Management</h3>
-        <p>Supporting responsible budgeting, resource allocation, cost awareness and efficient utilisation of organisational resources.</p>
-      </div>
-
-      <div class="soft-skill-card">
-        <div class="symbol">⚖️</div>
-        <h3>Professional Ethics & Integrity</h3>
-        <p>Maintaining confidentiality, accountability, honesty and ethical conduct while handling professional responsibilities.</p>
-      </div>
-
-      <div class="soft-skill-card">
-        <div class="symbol">⏱️</div>
-        <h3>Productivity & Time Management</h3>
-        <p>Prioritising tasks, meeting deadlines, organising workloads and maintaining productivity in a professional environment.</p>
-      </div>
-
-    </div>
-  </section>
-
   <!-- PROJECTS -->
   <section class="section-wrap projects-section">
     <div class="section-heading">
@@ -1236,7 +1120,7 @@ body:has(.portfolio-home) .page__share {
             <summary>Explore project details</summary>
             <p>Features include contribution records, parish and diocesan tracking, allocation calculations, analytics, reporting, user roles and audit logs.</p>
           </details>
-          <a class="project-link" href="https://cdmerp.kesug.com/" target="_blank" rel="noopener">Visit CDM ERP ↗</a>
+          <a class="project-link" href="/projects/">View Project Overview →</a>
         </div>
       </article>
 
@@ -1334,40 +1218,3 @@ body:has(.portfolio-home) .page__share {
   </footer>
 
 </div>
-/* FIX: REMOVE RIGHT-SIDE EMPTY SPACE */
-body:has(.portfolio-home) {
-  width: 100% !important;
-  max-width: 100% !important;
-  overflow-x: hidden !important;
-}
-
-body:has(.portfolio-home) #main,
-body:has(.portfolio-home) .initial-content,
-body:has(.portfolio-home) .page,
-body:has(.portfolio-home) .page__inner-wrap,
-body:has(.portfolio-home) .page__content,
-body:has(.portfolio-home) .archive,
-body:has(.portfolio-home) .page__footer {
-  width: 100% !important;
-  max-width: 100% !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  float: none !important;
-}
-
-body:has(.portfolio-home) .page {
-  display: block !important;
-}
-
-body:has(.portfolio-home) .page__inner-wrap {
-  display: block !important;
-}
-
-body:has(.portfolio-home) .portfolio-home {
-  width: 100vw !important;
-  max-width: 100vw !important;
-  margin-left: calc(50% - 50vw) !important;
-  margin-right: calc(50% - 50vw) !important;
-}
