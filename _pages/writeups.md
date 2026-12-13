@@ -8,7 +8,6 @@ toc: true
 toc_label: "Write-ups"
 toc_icon: "pen"
 ---
-
 <style>
 .write-page {
   --green: #024115;
