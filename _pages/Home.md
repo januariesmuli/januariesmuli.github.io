@@ -1,3 +1,4 @@
+
 ---
 layout: single
 title: "Home"
@@ -17,6 +18,7 @@ classes: wide
   font-family: inherit;
 }
 
+/* HERO SECTION */
 .home-portfolio .hero {
   background: linear-gradient(135deg, #062b18 0%, #024115 65%, #08733a 100%);
   border-radius: 22px;
@@ -96,6 +98,7 @@ classes: wide
   box-shadow: 0 10px 35px rgba(0,0,0,.35);
 }
 
+/* BUTTONS */
 .home-portfolio .hero-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -128,6 +131,7 @@ classes: wide
   opacity: .9;
 }
 
+/* SECTION HEADINGS */
 .home-portfolio .section-heading {
   color: var(--green);
   font-size: 25px;
@@ -142,6 +146,7 @@ classes: wide
   line-height: 1.9;
 }
 
+/* WHAT I DO */
 .home-portfolio .highlight-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -174,6 +179,7 @@ classes: wide
   margin: 0;
 }
 
+/* TECHNICAL SKILLS */
 .home-portfolio .skills {
   display: flex;
   flex-wrap: wrap;
@@ -191,6 +197,26 @@ classes: wide
   font-weight: 750;
 }
 
+/* SOFT SKILLS */
+.home-portfolio .soft-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.home-portfolio .soft-skill {
+  background: #fff;
+  border: 1px solid #dce9df;
+  border-left: 4px solid var(--gold);
+  padding: 16px 18px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+/* PROJECTS */
 .home-portfolio .project-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -222,6 +248,7 @@ classes: wide
   font-weight: 800;
 }
 
+/* CLOSING SECTION */
 .home-portfolio .closing {
   background: var(--dark);
   color: white;
@@ -241,6 +268,7 @@ classes: wide
   color: #e6eee8;
 }
 
+/* MOBILE RESPONSIVENESS */
 @media (max-width: 700px) {
   .home-portfolio .hero {
     padding: 35px 22px;
@@ -265,7 +293,8 @@ classes: wide
   }
 
   .home-portfolio .highlight-grid,
-  .home-portfolio .project-grid {
+  .home-portfolio .project-grid,
+  .home-portfolio .soft-skills-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -273,15 +302,22 @@ classes: wide
 
 <div class="home-portfolio">
 
+  <!-- HERO SECTION -->
   <section class="hero">
     <div class="hero-content">
 
       <div class="hero-text">
-        <div class="eyebrow">Welcome to My Professional Portfolio</div>
+
+        <div class="eyebrow">
+          Welcome to My Professional Portfolio
+        </div>
 
         <h1>JANUARIES MULI</h1>
 
-        <h2>ICT Professional | Web & Systems Developer | Cybersecurity Enthusiast</h2>
+        <h2>
+          ICT Professional | Web & Systems Developer |
+          Cybersecurity Enthusiast
+        </h2>
 
         <p>
           Transforming technology into practical solutions through innovation,
@@ -291,35 +327,45 @@ classes: wide
         </p>
 
         <div class="hero-buttons">
-          <a class="btn btn-primary" href="/resume/">Explore My Resume</a>
-          <a class="btn btn-outline" href="/projects/">View My Projects</a>
+          <a class="btn btn-primary" href="/resume/">
+            Explore My Resume
+          </a>
+
+          <a class="btn btn-outline" href="/projects/">
+            View My Projects
+          </a>
         </div>
+
       </div>
 
       <div class="profile-photo">
-        <img src="/assets/images/januaries-muli.jpg"
-             alt="Professional portrait of Januaries Muli">
+        <img
+          src="/assets/images/januaries-muli.jpg"
+          alt="Professional portrait of Januaries Muli">
       </div>
 
     </div>
   </section>
 
+  <!-- ABOUT ME -->
   <h2 class="section-heading">About Me</h2>
 
   <p class="intro">
-    I am an ICT professional currently serving as the <strong>Diocesan ICT Technician
-    at the Catholic Diocese of Maralal</strong>. My work involves managing ICT
-    infrastructure, supporting digital transformation, developing web-based
-    systems and maintaining reliable technology services.
+    I am an ICT professional currently serving as the
+    <strong>ICT Director at the Catholic Diocese of Maralal</strong>.
+    My work involves managing ICT infrastructure, supporting digital
+    transformation, developing web-based systems and maintaining reliable
+    technology services.
 
     <br><br>
 
     I have a strong interest in web development, database management,
     cybersecurity, networking and information systems. I enjoy identifying
-    technological challenges and developing solutions that improve efficiency,
-    security and service delivery.
+    technological challenges and developing solutions that improve
+    efficiency, security and service delivery.
   </p>
 
+  <!-- WHAT I DO -->
   <h2 class="section-heading">What I Do</h2>
 
   <div class="highlight-grid">
@@ -338,7 +384,8 @@ classes: wide
       <h3>Cybersecurity</h3>
       <p>
         Exploring information security, vulnerability assessment,
-        security analysis and responsible penetration testing in authorized labs.
+        security analysis and responsible penetration testing in
+        authorized labs.
       </p>
     </div>
 
@@ -353,6 +400,7 @@ classes: wide
 
   </div>
 
+  <!-- TECHNICAL SKILLS -->
   <h2 class="section-heading">Technical Skills</h2>
 
   <p>
@@ -360,6 +408,7 @@ classes: wide
   </p>
 
   <div class="skills">
+
     <span class="skill">HTML5</span>
     <span class="skill">CSS3</span>
     <span class="skill">JavaScript</span>
@@ -374,8 +423,59 @@ classes: wide
     <span class="skill">Git & GitHub</span>
     <span class="skill">CCTV Systems</span>
     <span class="skill">Server Administration</span>
+    <span class="skill">Systems Development</span>
+    <span class="skill">Technical Support</span>
+    <span class="skill">Hardware & Software Troubleshooting</span>
+    <span class="skill">System Administration</span>
+
   </div>
 
+  <!-- PROFESSIONAL SOFT SKILLS -->
+  <h2 class="section-heading">Professional Soft Skills</h2>
+
+  <p class="intro">
+    Beyond technical expertise, I value professionalism, effective
+    communication, teamwork and responsible leadership in delivering
+    successful ICT services and projects.
+  </p>
+
+  <div class="soft-skills-grid">
+
+    <div class="soft-skill">
+      💬 Good Communication Skills
+    </div>
+
+    <div class="soft-skill">
+      ❤️ Emotional Intelligence
+    </div>
+
+    <div class="soft-skill">
+      🤝 Teamwork and Collaboration
+    </div>
+
+    <div class="soft-skill">
+      🏢 Effective Communication with Management
+    </div>
+
+    <div class="soft-skill">
+      🧠 Critical Thinking and Problem-Solving
+    </div>
+
+    <div class="soft-skill">
+      💰 Financial Management
+    </div>
+
+    <div class="soft-skill">
+      ⚖️ Professional Ethics and Integrity
+    </div>
+
+    <div class="soft-skill">
+      ⏱️ Productivity and Time Management
+    </div>
+
+  </div>
+
+  <!-- FEATURED PROJECTS -->
   <h2 class="section-heading">Featured Projects</h2>
 
   <div class="project-grid">
@@ -387,7 +487,8 @@ classes: wide
         for communicating institutional information, events, news
         and services.
       </p>
-      <a href="https://maralalcatholicdiocese.org/" target="_blank" rel="noopener">
+      <a href="https://maralalcatholicdiocese.org/"
+         target="_blank" rel="noopener">
         Visit Website →
       </a>
     </div>
@@ -398,7 +499,8 @@ classes: wide
         Development of an online radio platform supporting digital
         broadcasting, programme information and listener engagement.
       </p>
-      <a href="https://radiomchungaji.co.ke/" target="_blank" rel="noopener">
+      <a href="https://radiomchungaji.co.ke/"
+         target="_blank" rel="noopener">
         Visit Website →
       </a>
     </div>
@@ -410,7 +512,10 @@ classes: wide
         platform with collection records, allocation tracking,
         reporting and user access controls.
       </p>
-      <a href="/projects/">Explore Project Details →</a>
+      <a href="https://cdmerp.kesug.com/"
+         target="_blank" rel="noopener">
+        Visit CDM ERP System →
+      </a>
     </div>
 
     <div class="project">
@@ -420,38 +525,62 @@ classes: wide
         web application parameter discovery and Linux command-line
         enumeration in authorized training environments.
       </p>
-      <a href="/labs/">Explore Lab Challenges →</a>
+      <a href="/labs/">
+        Explore Lab Challenges →
+      </a>
     </div>
 
   </div>
 
+  <!-- PROFESSIONAL DEVELOPMENT -->
   <h2 class="section-heading">Professional Development</h2>
 
   <div class="highlight">
+
     <h3>Cyber Shujaa Programme – Security Analyst Track</h3>
+
     <p>
-      <strong>United States International University-Africa (USIU-Africa)</strong>
+      <strong>
+        United States International University-Africa (USIU-Africa)
+      </strong>
+
       <br>
-      August – December 2026
+
+      August – November 2026
+
       <br><br>
-      Currently undertaking professional cybersecurity training
-      focused on security analysis, practical security skills and
+
+      Professional cybersecurity training focused on security analysis,
+      practical security skills, vulnerability assessment and
       information security.
     </p>
+
   </div>
 
+  <!-- CONTACT -->
   <section class="closing">
+
     <h2>Let's Connect and Collaborate</h2>
+
     <p>
       I welcome opportunities to collaborate, exchange ideas and contribute
       to projects that use technology to create meaningful impact.
     </p>
 
     <div class="hero-buttons" style="justify-content:center;">
-      <a class="btn btn-primary" href="/contact/">Contact Me</a>
-      <a class="btn btn-outline" href="https://github.com/januariesmuli"
-         target="_blank" rel="noopener">GitHub Profile</a>
+
+      <a class="btn btn-primary" href="/contact/">
+        Contact Me
+      </a>
+
+      <a class="btn btn-outline"
+         href="https://github.com/januariesmuli"
+         target="_blank" rel="noopener">
+        GitHub Profile
+      </a>
+
     </div>
+
   </section>
 
 </div>
