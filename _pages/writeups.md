@@ -1,13 +1,14 @@
 ---
 layout: single
-title: "Write-ups"
+title: "Professional Write-ups"
 permalink: /writeups/
-author_profile: true
+author_profile: false
 classes: wide
 toc: true
-toc_label: "Write-ups"
-toc_icon: "pen"
+toc_label: "Contents"
+toc_icon: "list"
 ---
+
 <style>
 .write-page {
   --green: #024115;
@@ -17,7 +18,6 @@ toc_icon: "pen"
   color: #26352b;
   line-height: 1.75;
 }
-
 .write-page .hero {
   background: linear-gradient(135deg, #062b18, #07552b);
   color: white;
@@ -27,7 +27,6 @@ toc_icon: "pen"
   text-align: center;
   margin: 20px 0 35px;
 }
-
 .write-page .hero .eyebrow {
   color: #e3c16b;
   text-transform: uppercase;
@@ -35,122 +34,30 @@ toc_icon: "pen"
   font-size: .8rem;
   font-weight: 800;
 }
-
 .write-page .hero h1 {
   color: white;
   font-size: clamp(2.2rem, 5vw, 3.5rem);
   margin: 12px 0;
 }
-
-.write-page .hero p {
-  color: #e8f2e9;
-  max-width: 680px;
-  margin: 0 auto;
-}
-
-.write-page .section-title {
+.write-page .hero p { color: #e8f2e9; max-width: 680px; margin: 0 auto; }
+.write-page h2 {
   color: var(--green);
   border-bottom: 2px solid var(--gold);
   padding-bottom: 12px;
   margin: 40px 0 22px;
 }
-
-.write-page .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
-  margin: 25px 0;
-}
-
-.write-page .card {
-  background: white;
-  border: 1px solid #dce8df;
-  border-top: 4px solid var(--green);
-  border-radius: 14px;
-  padding: 27px 20px;
-  box-shadow: 0 5px 18px rgba(0,0,0,.05);
-  transition: transform .25s ease, box-shadow .25s ease;
-}
-
-.write-page .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,.10);
-}
-
-.write-page .card h3 {
-  color: var(--green);
-  border: 0;
-  margin: 10px 0;
-}
-
-.write-page .card p {
-  font-size: .9rem;
-  color: #66736a;
-  margin-bottom: 12px;
-}
-
-.write-page .card a {
-  color: var(--green);
-  font-weight: 800;
-  text-decoration: none;
-}
-
-.write-page .card a:hover {
-  color: #a47b20;
-  text-decoration: underline;
-}
-
-.write-page .label {
-  color: #8a681e;
-  font-size: .75rem;
-  font-weight: 800;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.write-page .tag {
-  display: inline-block;
+.write-page h3 { color: var(--green); }
+.write-page table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+.write-page th { background: var(--green); color: white; padding: 12px; text-align: left; }
+.write-page td { border: 1px solid #dce8df; padding: 12px; }
+.write-page code {
   background: #e8f2e9;
   color: #024115;
-  border: 1px solid #c9dfcc;
-  padding: 4px 10px;
-  border-radius: 30px;
-  font-size: .75rem;
-  font-weight: 700;
-  margin: 3px 3px 0 0;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: .85rem;
 }
-
-.write-page .badge {
-  display: inline-block;
-  padding: 4px 11px;
-  border-radius: 30px;
-  font-size: .75rem;
-  font-weight: 800;
-}
-
-.write-page .badge-easy { background: #e8f2e9; color: #024115; border: 1px solid #c9dfcc; }
-.write-page .badge-medium { background: #fffaf0; color: #8a681e; border: 1px solid #ead9ad; }
-.write-page .badge-hard { background: #fdecea; color: #8b1e1e; border: 1px solid #f0c2c2; }
-.write-page .badge-progress { background: #fffaf0; color: #8a681e; border: 1px solid #ead9ad; }
-
-.write-page .intro {
-  background: var(--light);
-  border-left: 5px solid var(--green);
-  border-radius: 9px;
-  padding: 22px;
-}
-
-.write-page .featured {
-  background: var(--light);
-  border: 1px solid #d9e7dc;
-  border-left: 5px solid var(--gold);
-  border-radius: 12px;
-  padding: 28px;
-}
-
-.write-page .featured h3 { color: var(--green); border: 0; margin-top: 0; }
-.write-page .featured p { color: #4a5a4f; }
-
+.write-page a { color: var(--green); font-weight: 700; }
 .write-page .cta {
   background: linear-gradient(135deg, #062b18, #07552b);
   color: white;
@@ -159,10 +66,8 @@ toc_icon: "pen"
   border-radius: 16px;
   margin: 40px 0 15px;
 }
-
-.write-page .cta h2 { color: white; border: 0; margin-top: 0; }
+.write-page .cta h2 { color: white; border: 0; }
 .write-page .cta p { color: #e8f2e9; }
-
 .write-page .cta a {
   display: inline-block;
   background: var(--gold);
@@ -173,19 +78,9 @@ toc_icon: "pen"
   text-decoration: none;
   margin: 8px 5px 0;
 }
-
-.write-page .cta a:hover { background: #e3c16b; text-decoration: none; }
-
-.write-page .footer-note {
-  text-align: center;
-  color: #66736a;
-  font-size: .85rem;
-  margin-top: 25px;
-}
-
+.write-page .footer-note { text-align: center; color: #66736a; font-size: .85rem; margin-top: 25px; }
 @media(max-width:600px) {
   .write-page .hero { padding: 35px 18px; }
-  .write-page .card { padding: 22px 15px; }
   .write-page .cta { padding: 30px 18px; }
 }
 </style>
@@ -193,169 +88,300 @@ toc_icon: "pen"
 <div class="write-page">
 
 <div class="hero">
-
-<p class="eyebrow">Cybersecurity • Labs • Learning Notes</p>
-
-<h1>Write-ups</h1>
-
-<p>
-Step-by-step notes from my cybersecurity labs, CTF practice and Cyber Shujaa training. I write to learn, to document, and to help others understand the why behind every command.
-</p>
-
+<p class="eyebrow">Professional Experience • Case Studies • Technical Write-ups</p>
+<h1>Professional Write-ups</h1>
+<p>Professional documentation and technical case studies in ICT, systems development, infrastructure management, web development and cybersecurity.</p>
 </div>
 
-<div class="intro">
+# Professional Experience & Technical Case Studies
 
-All write-ups here are from <strong>authorized training environments</strong> — TryHackMe, Hack The Box Academy, Cyber Shujaa labs and my own lab setups. No real systems were tested without permission.
-<br><br>
-<strong>How I write:</strong> Objective → Recon → Enumeration → Exploitation → Fix / Mitigation → Lesson Learned.
-</div>
+Welcome to my professional documentation and technical write-ups. This page highlights my experience in Information and Communication Technology, systems development, ICT infrastructure management, web development and cybersecurity.
 
-<!-- FEATURED -->
+Through practical projects and continuous professional development, I focus on using technology to solve organisational challenges, improve efficiency and strengthen digital security.
 
-<h2 class="section-title">Featured Write-up</h2>
+---
 
-<div class="featured">
-<p class="label">Featured | SQL Injection | TryHackMe Lab</p>
-<h3>SQL Injection: From Parameter Discovery to Database Extraction</h3>
-<p>
-How I found a vulnerable parameter, confirmed SQL injection, enumerated the database, and extracted data — then fixed it with prepared statements. A complete beginner-friendly breakdown of one of the most common web vulnerabilities.
-</p>
-<span class="tag">SQLi</span><span class="tag">Web Security</span><span class="tag">Burp Suite</span><span class="tag">MySQL</span><br><br>
-<strong>Difficulty:</strong> <span class="badge badge-medium">Medium</span> &nbsp; <strong>Time:</strong> 15 min read<br><br>
-<a href="#all-writeups">Read the Write-up ↓</a>
-</div>
+## 1. Professional Experience – ICT Director
 
-<!-- CATEGORIES -->
+**Organisation:** Catholic Diocese of Maralal  
+**Position:** ICT Director  
+**Period:** 2025 – Present  
+**Category:** ICT Management and Administration
 
-<h2 class="section-title">Browse by Topic</h2>
+### Overview
 
-<div class="grid">
+I serve as ICT Director at the Catholic Diocese of Maralal, where I contribute to the planning, coordination and management of ICT infrastructure, digital platforms and technology services.
 
-<div class="card">
-<p class="label">01</p>
-<h3>Web Application Security</h3>
-<p>SQLi, XSS, authentication flaws, parameter discovery and fuzzing.</p>
-<span class="tag">SQL Injection</span><span class="tag">Fuzzing</span><span class="tag">Burp Suite</span>
-</div>
+My work involves supporting the organisation's digital transformation through reliable ICT systems, improved connectivity, technical support and the implementation of technology-driven solutions.
 
-<div class="card">
-<p class="label">02</p>
-<h3>Linux & Enumeration</h3>
-<p>Linux command-line, file enumeration, privilege checks and system recon.</p>
-<span class="tag">Linux</span><span class="tag">Enumeration</span><span class="tag">Bash</span>
-</div>
+### Key Responsibilities
 
-<div class="card">
-<p class="label">03</p>
-<h3>Networking & Security</h3>
-<p>Network scanning, service enumeration and secure configuration.</p>
-<span class="tag">Nmap</span><span class="tag">Networking</span><span class="tag">Hardening</span>
-</div>
+- Managing ICT infrastructure, systems and digital services.
+- Coordinating technical support and systems administration.
+- Managing diocesan websites and online platforms.
+- Supporting parish and institutional ICT infrastructure.
+- Coordinating networking, internet connectivity and server maintenance.
+- Supporting CCTV, biometric and access-control systems.
+- Participating in ICT planning, budgeting and procurement.
+- Promoting cybersecurity awareness and responsible technology use.
 
-<div class="card">
-<p class="label">04</p>
-<h3>Cyber Shujaa Journey</h3>
-<p>Notes, labs and lessons from my Security Analyst Track training.</p>
-<span class="tag">Cyber Shujaa</span><span class="tag">Security Analyst</span><span class="tag">In Progress</span>
-</div>
+### Professional Focus
 
-</div>
+My approach to ICT management is centred on service delivery, accountability, information security, innovation and effective utilisation of organisational resources.
 
-<!-- ALL WRITE-UPS -->
+---
 
-<h2 class="section-title" id="all-writeups">All Write-ups</h2>
+## 2. CDM ERP – Contributions Management System
 
-<div class="grid">
+**Organisation:** Catholic Diocese of Maralal  
+**Role:** System Developer / ICT Administrator  
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript  
+**Category:** Software and Systems Development
 
-<div class="card">
-<p class="label">TryHackMe | Web Security</p>
-<h3>01. SQL Injection – Finding and Exploiting a Vulnerable Parameter</h3>
-<p><strong>What I did:</strong> Discovered a vulnerable URL parameter, tested for SQLi, enumerated tables and extracted data in an authorized lab.</p>
-<p><strong>Key lesson:</strong> Never trust user input. Use prepared statements and least-privilege DB users.</p>
-<span class="tag">SQLi</span><span class="tag">MySQL</span><span class="tag">Web</span><br><br>
-<span class="badge badge-medium">Medium</span> &nbsp; 15 min read
-</div>
+### Project Overview
 
-<div class="card">
-<p class="label">TryHackMe | Enumeration</p>
-<h3>02. Web Parameter Discovery & Fuzzing</h3>
-<p><strong>What I did:</strong> Used wordlists and fuzzing to discover hidden parameters, directories and endpoints.</p>
-<p><strong>Key lesson:</strong> What you don't see in the UI can still be exposed. Always map the attack surface.</p>
-<span class="tag">Fuzzing</span><span class="tag">Gobuster</span><span class="tag">FFUF</span><br><br>
-<span class="badge badge-easy">Easy</span> &nbsp; 10 min read
-</div>
+The CDM ERP is a web-based Contributions Management System developed to support the recording, monitoring and management of financial contributions within the Catholic Diocese of Maralal.
 
-<div class="card">
-<p class="label">Hack The Box Academy | Linux</p>
-<h3>03. Linux Command-Line Enumeration for Beginners</h3>
-<p><strong>What I did:</strong> Practised file permissions, users, processes, cron jobs and SUID binaries for privilege escalation checks.</p>
-<p><strong>Key lesson:</strong> Enumeration is 80% of the work. Exploitation is the easy part.</p>
-<span class="tag">Linux</span><span class="tag">Enumeration</span><span class="tag">Privilege Escalation</span><br><br>
-<span class="badge badge-easy">Easy</span> &nbsp; 12 min read
-</div>
+The project focuses on digitising contribution records, improving information organisation and providing authorised users with access to financial records and reporting features.
 
-<div class="card">
-<p class="label">Cyber Shujaa | Security Analyst</p>
-<h3>04. My Cyber Shujaa Journey – Security Analyst Track <span class="badge badge-progress">In Progress</span></h3>
-<p><strong>What I'm learning:</strong> Security analysis, risk management, vulnerability assessment and practical security testing.</p>
-<p><strong>Key lesson:</strong> A good analyst documents everything — findings without evidence are just opinions.</p>
-<span class="tag">Cyber Shujaa</span><span class="tag">USIU-Africa</span><span class="tag">Security Analyst</span><br><br>
-<span class="badge badge-progress">In Progress</span> &nbsp; Ongoing series
-</div>
+### Project Objectives
 
-<div class="card">
-<p class="label">Web Security | Vulnerability Assessment</p>
-<h3>05. How I Do a Basic Web Vulnerability Assessment</h3>
-<p><strong>What I did:</strong> A simple checklist — recon, mapping, testing inputs, checking headers, cookies and auth, then reporting.</p>
-<p><strong>Key lesson:</strong> A structured process beats random testing every time.</p>
-<span class="tag">Vulnerability Assessment</span><span class="tag">Checklist</span><span class="tag">Reporting</span><br><br>
-<span class="badge badge-easy">Easy</span> &nbsp; 8 min read
-</div>
+- Digitise contribution management processes.
+- Improve accuracy and organisation of financial records.
+- Provide centralised access to contribution information.
+- Simplify reporting and financial monitoring.
+- Support parish-level contribution management.
+- Improve system security and user access control.
 
-<div class="card">
-<p class="label">Defensive Security | Hardening</p>
-<h3>06. How to Fix SQL Injection – A Developer's Guide</h3>
-<p><strong>What I did:</strong> Rebuilt a vulnerable PHP + MySQL login using prepared statements, input validation and least-privilege users.</p>
-<p><strong>Key lesson:</strong> Offensive skills make you a better defender.</p>
-<span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Secure Coding</span><br><br>
-<span class="badge badge-medium">Medium</span> &nbsp; 12 min read
-</div>
+### Key Features
 
-</div>
+- Contribution recording and management.
+- Financial transaction history.
+- Dashboard and analytics.
+- Excel data export.
+- User authentication and access control.
+- Audit and accountability features.
+- Parish-level management functionality.
+- Login protection and account security controls.
 
-<!-- TOOLS -->
+### My Responsibilities
 
-<h2 class="section-title">Tools I Use in Write-ups</h2>
+- System analysis and development.
+- PHP application development.
+- MySQL database design and management.
+- User interface development.
+- Implementation of authentication and access controls.
+- System testing, troubleshooting and maintenance.
 
-<div class="intro">
-<span class="tag">Burp Suite</span> <span class="tag">Nmap</span> <span class="tag">FFUF</span> <span class="tag">Gobuster</span> <span class="tag">SQLmap (Lab Only)</span> <span class="tag">Linux Terminal</span> <span class="tag">Wireshark</span> <span class="tag">TryHackMe</span> <span class="tag">Hack The Box Academy</span>
-</div>
+### Technologies Used
 
-<!-- CTA -->
+`PHP` `MySQL` `HTML5` `CSS3` `JavaScript` `Bootstrap`
+
+### Project Link
+
+[Visit CDM ERP System](https://cdmerp.kesug.com/)
+
+---
+
+## 3. ICT Infrastructure and Digital Transformation
+
+**Organisation:** Catholic Diocese of Maralal  
+**Role:** ICT Project Coordination and Technical Support  
+**Category:** ICT Infrastructure and Systems Administration
+
+### Overview
+
+ICT infrastructure is essential for reliable communication, information management and service delivery. My work involves supporting the deployment, maintenance and improvement of technology infrastructure across diocesan offices and institutions.
+
+### Areas of Involvement
+
+**CCTV and Surveillance Systems**
+
+Supporting CCTV infrastructure, installation coordination, system configuration and surveillance system maintenance.
+
+**Biometric Systems**
+
+Supporting biometric identification and access-control solutions to improve institutional security and attendance management.
+
+**Networking and Connectivity**
+
+Supporting network infrastructure, internet connectivity, troubleshooting and communication between offices and institutions.
+
+**Computer Laboratory Infrastructure**
+
+Participating in ICT infrastructure development, including computer laboratory installation and technical support.
+
+**Hospital ICT Systems**
+
+Supporting ICT systems implementation and technical services at Wamba Hospital.
+
+### Key Skills Demonstrated
+
+- Network administration.
+- Hardware and software maintenance.
+- CCTV systems.
+- Biometric systems.
+- Server administration.
+- Technical troubleshooting.
+- ICT project coordination.
+- Infrastructure planning.
+
+---
+
+## 4. Cybersecurity Practical Experience and Security Analysis
+
+**Training:** Cyber Shujaa Security Analyst Programme  
+**Institution:** USIU-Africa  
+**Category:** Cybersecurity and Information Security
+
+### Overview
+
+My cybersecurity development focuses on understanding information security principles, identifying vulnerabilities, analysing security threats and applying practical defensive security techniques.
+
+Through structured training and authorised cybersecurity laboratories, I continue developing practical skills in security analysis, network investigation and web application security.
+
+### Areas of Practical Learning
+
+**Web Application Security**
+
+- Understanding SQL injection vulnerabilities.
+- Analysing insecure application behaviour.
+- Understanding authentication weaknesses.
+- Learning secure coding and remediation practices.
+
+**Network Security**
+
+- Network scanning and service enumeration.
+- Identifying exposed services in authorised lab environments.
+- Understanding network security risks.
+- Learning network monitoring principles.
+
+**Linux and System Security**
+
+- Linux command-line administration.
+- File permissions and access control.
+- System investigation and enumeration.
+- Basic security hardening.
+
+**Digital Forensics**
+
+- Investigating digital artefacts.
+- Analysing system and application logs.
+- Understanding evidence collection.
+- Learning incident investigation techniques.
+
+### Cybersecurity Learning Platforms
+
+- [TryHackMe](https://tryhackme.com/p/januariesmuli87?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=5e68833cbcd4&utm_source=copy&share_date=2026-12-13&sharerId=6a7c15b1864480167c025e7d)
+- [Hack The Box](https://academy.hackthebox.com/app/library/modules?tab=all)
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+
+### Professional Development
+
+I am committed to continuous learning and improving my ability to identify, analyse and respond to cybersecurity threats.
+
+*Note: Practical exercises and lab findings documented here are from authorised training environments.*
+
+---
+
+## 5. Web Development and Digital Communication Platforms
+
+**Category:** Web Development and Digital Transformation  
+**Technologies:** HTML, CSS, JavaScript, PHP, WordPress and MySQL
+
+### Overview
+
+I develop and maintain web-based platforms that support institutional communication, information sharing and digital service delivery.
+
+My web development experience includes building websites, managing content, integrating online services and maintaining website infrastructure.
+
+### Project 1: Catholic Diocese of Maralal Website
+
+**Website:** [maralalcatholicdiocese.org](https://maralalcatholicdiocese.org/)
+
+The diocesan website provides an online platform for sharing institutional information, diocesan news, announcements, pastoral activities and other important updates.
+
+My involvement includes website development, maintenance, content management and technical administration.
+
+### Project 2: Radio Mchungaji Website
+
+**Website:** [radiomchungaji.co.ke](https://radiomchungaji.co.ke/)
+
+Radio Mchungaji is a digital media platform supporting online communication and radio broadcasting.
+
+The website integrates online radio streaming and provides a digital presence for sharing programmes, announcements and media content.
+
+### Skills Demonstrated
+
+- Website development and maintenance.
+- Responsive web design.
+- Content management systems.
+- WordPress administration.
+- PHP and MySQL.
+- Online streaming integration.
+- Website hosting and deployment.
+- Website troubleshooting.
+
+---
+
+## 6. Technical Skills and Tools
+
+| Area | Technologies and Skills |
+|---|---|
+| Programming | PHP, JavaScript, HTML, CSS |
+| Databases | MySQL |
+| Web Development | WordPress, Jekyll, Bootstrap |
+| Networking | Network configuration and troubleshooting |
+| Cybersecurity | Security analysis, vulnerability assessment |
+| Operating Systems | Windows and Linux |
+| Infrastructure | CCTV, biometrics, servers and networking |
+| Administration | System maintenance, backups and user management |
+
+---
+
+## 7. Professional Philosophy
+
+I believe technology should be practical, secure, reliable and accessible. My approach to ICT is centred on solving real-world challenges, improving organisational processes and supporting people through effective technology solutions.
+
+I value continuous learning, professional integrity, teamwork and responsible management of digital resources.
+
+My professional goal is to contribute to meaningful digital transformation through innovative systems, effective ICT management and stronger cybersecurity practices.
+
+---
+
+## 8. Contact and Professional Links
+
+**Professional Portfolio:** [januariesmuli.github.io](https://januariesmuli.github.io/)
+
+**GitHub:** [github.com/januariesmuli](https://github.com/januariesmuli)
+
+**TryHackMe:** [Visit Profile](https://tryhackme.com/p/januariesmuli87?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=5e68833cbcd4&utm_source=copy&share_date=2026-12-13&sharerId=6a7c15b1864480167c025e7d)
+
+**Hack The Box:** [Visit Platform](https://academy.hackthebox.com/app/library/modules?tab=all)
+
+---
+
+*This page serves as a record of my professional experience, technical projects, practical learning and continuous development in Information and Communication Technology.*
 
 <div class="cta">
 
-<h2>Follow My Lab Journey</h2>
+<h2>Let's Connect</h2>
 
-<p>
-New write-ups are added as I complete new labs and Cyber Shujaa modules. Follow me on TryHackMe and Hack The Box, or reach out if you want to collaborate on a lab.
-</p>
+<p>Interested in collaboration, ICT projects or cybersecurity learning? Reach out through my contact page.</p>
 
-<a href="https://tryhackme.com/p/januariesmuli87" target="_blank" rel="noopener">🛡️ TryHackMe</a>
-<a href="https://academy.hackthebox.com/" target="_blank" rel="noopener">📦 Hack The Box</a>
 <a href="/contact/">✉ Contact Me</a>
+<a href="/certifications/">🏆 View Certifications</a>
 
 <p style="margin-top:22px;">
 <strong>JANUARIES MULI</strong><br>
-Diocesan ICT Technician | Web Developer | Systems Developer | Cybersecurity Enthusiast
+ICT Director | Web Developer | Systems Developer | Cybersecurity Enthusiast
 </p>
 
 </div>
 
 <p class="footer-note">
 <strong>JANUARIES MULI</strong><br>
-Cybersecurity Write-ups • Labs • Learning Notes
+Professional Write-ups
 </p>
 
 </div>
