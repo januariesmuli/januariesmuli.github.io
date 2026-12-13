@@ -256,31 +256,6 @@ Professional cybersecurity training focusing on security analysis, practical cyb
 
 </div>
 
-<div class="timeline-item">
-<h3>Diploma in Information Communication Technology</h3>
-
-**Thika Institute of Business Studies (TIBS) | 2021 – 2023**
-
-Comprehensive ICT training covering systems development, networking, databases, web development and ICT support.
-
-[View Graduation Certificate →](https://drive.google.com/file/d/1yKAwqD_BVLEVjhphjXgqnRjAORflMUfm/view?usp=drive_link)
-
-</div>
-
-<div class="timeline-item">
-<h3>Kenya Certificate of Secondary Education (KCSE)</h3>
-
-**Nzukini High School | 2015 – 2019**
-
-</div>
-
-<div class="timeline-item">
-<h3>Kenya Certificate of Primary Education (KCPE)</h3>
-
-**Nzikini Primary School | 2006 – 2014**
-
-</div>
-
 </div>
 
 <!-- CV / CORE DOCUMENTS -->
