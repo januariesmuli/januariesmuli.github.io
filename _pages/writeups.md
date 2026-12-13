@@ -17,26 +17,35 @@ toc_icon: "book-open"
   --light: #f0f6f1;
   color: #26352b;
   line-height: 1.8;
+  overflow-x: hidden;
 }
+/* HERO - ANIMATED */
 .write-page .hero {
-  background: linear-gradient(135deg, #062b18 0%, #07552b 55%, #0a7a3a 100%);
+  background: linear-gradient(120deg, #062b18, #07552b, #0a7a3a, #062b18);
+  background-size: 300% 300%;
+  animation: heroGlow 10s ease infinite;
   color: white;
-  padding: 70px 30px 60px;
-  border-radius: 22px;
+  padding: 78px 30px 65px;
+  border-radius: 24px;
   border-bottom: 6px solid var(--gold);
   text-align: center;
   margin: 20px 0 35px;
   position: relative;
   overflow: hidden;
+  box-shadow: 0 20px 50px rgba(2,65,21,.25);
+}
+@keyframes heroGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 .write-page .hero:before {
-  content: "01 // 10 // 11";
+  content: "✦ ✦ ✦";
   position: absolute;
-  top: 18px; right: 22px;
-  color: rgba(255,255,255,.25);
-  font-weight: 800;
-  letter-spacing: 2px;
-  font-size: .8rem;
+  top: 20px; right: 24px;
+  color: rgba(255,255,255,.35);
+  font-size: 1rem;
+  letter-spacing: 6px;
 }
 .write-page .hero .eyebrow {
   color: #e3c16b;
@@ -47,40 +56,81 @@ toc_icon: "book-open"
 }
 .write-page .hero h1 {
   color: white;
-  font-size: clamp(2.4rem, 6vw, 4rem);
-  line-height: 1.05;
-  margin: 14px 0;
+  font-size: clamp(2.6rem, 7vw, 4.6rem);
+  line-height: 1.02;
+  margin: 16px 0;
+  text-shadow: 0 4px 20px rgba(0,0,0,.3);
 }
-.write-page .hero h1 em { color: #e3c16b; font-style: normal; }
-.write-page .hero p { color: #e8f2e9; max-width: 700px; margin: 0 auto; font-size: 1.05rem; }
-.write-page .hero-badges { margin-top: 22px; }
+.write-page .hero h1 em {
+  color: #e3c16b;
+  font-style: normal;
+  background: linear-gradient(90deg, #e3c16b, #fff2b8, #e3c16b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.write-page .hero p { color: #e8f2e9; max-width: 720px; margin: 0 auto; font-size: 1.08rem; }
+.write-page .hero-badges { margin-top: 26px; }
 .write-page .hero-badges span {
   display: inline-block;
-  background: rgba(255,255,255,.12);
-  border: 1px solid rgba(255,255,255,.3);
+  background: rgba(255,255,255,.13);
+  border: 1px solid rgba(255,255,255,.35);
+  backdrop-filter: blur(4px);
   color: white;
-  padding: 6px 14px;
+  padding: 8px 16px;
   border-radius: 30px;
-  font-size: .82rem;
+  font-size: .84rem;
   margin: 4px;
+  transition: transform .25s ease, background .25s ease;
 }
+.write-page .hero-badges span:hover { transform: translateY(-3px) scale(1.03); background: rgba(255,255,255,.22); }
+.write-page .hero-scroll {
+  margin-top: 30px;
+  display: inline-block;
+  color: #e3c16b;
+  font-weight: 800;
+  font-size: .85rem;
+  letter-spacing: 2px;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(6px)} }
+
+/* STATS STRIP */
+.write-page .stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin: 28px 0;
+}
+.write-page .stat {
+  background: white;
+  border: 1px solid #dce8df;
+  border-radius: 14px;
+  padding: 20px 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,.04);
+}
+.write-page .stat b { display: block; color: var(--green); font-size: 1.9rem; line-height: 1; }
+.write-page .stat span { font-size: .8rem; color: #66736a; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+
 .write-page h2 {
   color: var(--green);
   border-bottom: 2px solid var(--gold);
   padding-bottom: 12px;
-  margin: 48px 0 22px;
-  font-size: 1.7rem;
+  margin: 52px 0 22px;
+  font-size: 1.8rem;
 }
 .write-page h3 { color: var(--green); }
 .write-page .quote {
-  background: #fffaf0;
-  border-left: 5px solid var(--gold);
-  padding: 22px 24px;
-  border-radius: 10px;
-  font-size: 1.15rem;
+  background: linear-gradient(135deg, #fffaf0, #ffffff);
+  border-left: 6px solid var(--gold);
+  padding: 26px 26px;
+  border-radius: 12px;
+  font-size: 1.22rem;
   font-style: italic;
   color: #3a4a3e;
-  margin: 28px 0;
+  margin: 30px 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,.04);
 }
 .write-page .quote b { color: var(--green); font-style: normal; }
 .write-page .story-grid {
@@ -93,26 +143,39 @@ toc_icon: "book-open"
   background: white;
   border: 1px solid #dce8df;
   border-top: 4px solid var(--green);
-  border-radius: 16px;
-  padding: 26px 22px;
+  border-radius: 18px;
+  padding: 28px 22px;
   box-shadow: 0 5px 18px rgba(0,0,0,.05);
+  transition: transform .3s ease, box-shadow .3s ease;
+  position: relative;
+  overflow: hidden;
 }
+.write-page .story-card:hover { transform: translateY(-7px); box-shadow: 0 18px 35px rgba(2,65,21,.14); }
 .write-page .story-card:nth-child(2) { border-top-color: var(--gold); }
 .write-page .story-card:nth-child(3) { border-top-color: #0a7a3a; }
 .write-page .story-card h3 { margin: 8px 0; border: 0; }
-.write-page .story-card p { font-size: .92rem; color: #66736a; }
+.write-page .story-card p { font-size: .93rem; color: #66736a; }
 .write-page .number {
-  font-size: 2.4rem;
+  font-size: 2.6rem;
   font-weight: 900;
   color: #e8f2e9;
   line-height: 1;
 }
 .write-page .chapter {
   background: var(--light);
-  border-radius: 16px;
-  padding: 30px;
-  margin: 28px 0;
+  border-radius: 18px;
+  padding: 32px;
+  margin: 30px 0;
   border: 1px solid #d9e7dc;
+  position: relative;
+}
+.write-page .chapter:before {
+  content: "";
+  position: absolute;
+  left: 0; top: 24px; bottom: 24px;
+  width: 5px;
+  background: var(--gold);
+  border-radius: 10px;
 }
 .write-page .chapter-label {
   color: #8a681e;
@@ -121,7 +184,7 @@ toc_icon: "book-open"
   letter-spacing: 2px;
   text-transform: uppercase;
 }
-.write-page .chapter h3 { margin: 8px 0; border: 0; font-size: 1.5rem; }
+.write-page .chapter h3 { margin: 8px 0; border: 0; font-size: 1.55rem; }
 .write-page .pill {
   display: inline-block;
   background: #e8f2e9;
@@ -132,7 +195,9 @@ toc_icon: "book-open"
   font-size: .8rem;
   font-weight: 700;
   margin: 3px 3px 0 0;
+  transition: transform .2s ease;
 }
+.write-page .pill:hover { transform: scale(1.06); background: #d6ebd8; }
 .write-page code {
   background: #e8f2e9;
   color: #024115;
@@ -140,25 +205,45 @@ toc_icon: "book-open"
   border-radius: 5px;
   font-size: .85rem;
 }
-.write-page table { width: 100%; border-collapse: collapse; margin: 20px 0; }
-.write-page th { background: var(--green); color: white; padding: 12px; text-align: left; }
-.write-page td { border: 1px solid #dce8df; padding: 12px; }
+.write-page table { width: 100%; border-collapse: collapse; margin: 20px 0; overflow: hidden; border-radius: 12px; }
+.write-page th { background: var(--green); color: white; padding: 13px; text-align: left; }
+.write-page td { border: 1px solid #dce8df; padding: 13px; }
+.write-page tr:nth-child(even) td { background: #f7faf7; }
 .write-page a { color: var(--green); font-weight: 700; }
 .write-page .timeline { border-left: 3px solid var(--gold); margin-left: 9px; padding-left: 24px; }
-.write-page .timeline-item { position: relative; margin-bottom: 28px; }
+.write-page .timeline-item { position: relative; margin-bottom: 30px; background: white; border: 1px solid #e6efe8; border-radius: 12px; padding: 18px 18px 18px 20px; margin-left: 8px; }
 .write-page .timeline-item:before {
   content: "";
-  position: absolute; left: -32px; top: 8px;
-  width: 13px; height: 13px; border-radius: 50%;
-  background: var(--green); border: 2px solid var(--gold);
+  position: absolute; left: -40px; top: 22px;
+  width: 15px; height: 15px; border-radius: 50%;
+  background: var(--green); border: 3px solid var(--gold);
+  box-shadow: 0 0 0 4px #f0f6f1;
 }
+/* PROGRESS BAR - CREATIVE */
+.write-page .progress-wrap { background: white; border: 1px solid #dce8df; border-radius: 14px; padding: 20px; margin: 20px 0; }
+.write-page .progress-bar { height: 12px; background: #e8f2e9; border-radius: 30px; overflow: hidden; margin-top: 10px; }
+.write-page .progress-fill { height: 100%; width: 72%; background: linear-gradient(90deg, #024115, #0a7a3a, #c69b35); border-radius: 30px; animation: fill 1.8s ease forwards; }
+@keyframes fill { from { width: 0; } to { width: 72%; } }
+/* NEXT CHAPTER TEASER */
+.write-page .next-chapter {
+  background: linear-gradient(135deg, #062b18, #0a7a3a);
+  color: white;
+  border-radius: 18px;
+  padding: 32px;
+  margin: 36px 0;
+  text-align: center;
+  border: 1px solid #c69b35;
+}
+.write-page .next-chapter h3 { color: #e3c16b; border: 0; margin: 0 0 8px; font-size: 1.6rem; }
+.write-page .next-chapter p { color: #e8f2e9; }
 .write-page .cta {
   background: linear-gradient(135deg, #062b18, #07552b);
   color: white;
-  padding: 48px 25px;
+  padding: 52px 25px;
   text-align: center;
-  border-radius: 18px;
+  border-radius: 20px;
   margin: 48px 0 15px;
+  box-shadow: 0 20px 40px rgba(2,65,21,.22);
 }
 .write-page .cta h2 { color: white; border: 0; }
 .write-page .cta p { color: #e8f2e9; }
@@ -167,16 +252,19 @@ toc_icon: "book-open"
   background: var(--gold);
   color: #102316 !important;
   padding: 14px 28px;
-  border-radius: 9px;
+  border-radius: 10px;
   font-weight: 800;
   text-decoration: none;
   margin: 8px 5px 0;
+  transition: transform .2s ease;
 }
+.write-page .cta a:hover { transform: translateY(-2px); background: #e3c16b; }
 .write-page .footer-note { text-align: center; color: #66736a; font-size: .85rem; margin-top: 25px; }
 @media(max-width:600px) {
-  .write-page .hero { padding: 42px 18px; }
-  .write-page .chapter { padding: 20px 16px; }
-  .write-page .cta { padding: 32px 18px; }
+  .write-page .hero { padding: 48px 18px; }
+  .write-page .chapter { padding: 22px 16px; }
+  .write-page .cta { padding: 34px 18px; }
+  .write-page .timeline-item { margin-left: 0; }
 }
 </style>
 
@@ -194,6 +282,14 @@ I'm Januaries Muli. I don't just manage ICT — I build the systems, break them 
 <span>🛡️ Cyber Shujaa — Security Analyst</span>
 <span>🏛️ ICT Director, Catholic Diocese of Maralal</span>
 </div>
+<div><span class="hero-scroll">↓ SCROLL MY STORY ↓</span></div>
+</div>
+
+<div class="stats">
+<div class="stat"><b>2025 —</b><span>ICT Director</span></div>
+<div class="stat"><b>03</b><span>Live Platforms Built</span></div>
+<div class="stat"><b>01</b><span>ERP System Live</span></div>
+<div class="stat"><b>∞</b><span>Learning Mode: ON</span></div>
 </div>
 
 <div class="quote">
@@ -206,7 +302,7 @@ I'm Januaries Muli. I don't just manage ICT — I build the systems, break them 
 ## Chapter 01 — The Director Who Still Codes
 
 <div class="chapter">
-<p class="chapter-label">Catholic Diocese of Maralal • 2025 — Present</p>
+<p class="chapter-label">Catholic Diocese of Maralal • 2025 — Present • Chapter 01</p>
 <h3>ICT Director, But Hands-On</h3>
 <p>
 Most directors stop touching keyboards. I didn't. As <strong>ICT Director</strong>, I plan, coordinate and manage ICT infrastructure, digital platforms and technology services — and I still build, fix, and secure them myself.
@@ -234,7 +330,7 @@ From parish offices to hospitals, from CCTV to servers, my job is to make techno
 ## Chapter 02 — The System That Changed Everything
 
 <div class="chapter">
-<p class="chapter-label">Case Study • Software & Systems Development</p>
+<p class="chapter-label">Case Study • Software & Systems Development • Chapter 02</p>
 <h3>CDM ERP — Contributions Management System</h3>
 <p>
 <strong>The problem:</strong> Contribution records were scattered, hard to track, hard to audit.
@@ -259,7 +355,7 @@ From parish offices to hospitals, from CCTV to servers, my job is to make techno
 ## Chapter 03 — The Invisible Infrastructure
 
 <div class="chapter">
-<p class="chapter-label">ICT Infrastructure & Digital Transformation</p>
+<p class="chapter-label">ICT Infrastructure & Digital Transformation • Chapter 03</p>
 <h3>Good Infrastructure Is Invisible. Bad Infrastructure Is All You Notice.</h3>
 <p>
 My work here is the unglamorous work that keeps everything running: networks, connectivity, servers, labs, hospitals, cameras, biometrics.
@@ -279,7 +375,7 @@ My work here is the unglamorous work that keeps everything running: networks, co
 ## Chapter 04 — The Lab Where I Break Things (On Purpose)
 
 <div class="chapter">
-<p class="chapter-label">Cyber Shujaa • USIU-Africa • Security Analyst Track</p>
+<p class="chapter-label">Cyber Shujaa • USIU-Africa • Security Analyst Track • Chapter 04</p>
 <h3>Learn Attack To Build Defence</h3>
 <p>
 Cybersecurity isn't theory for me. I learn by doing — in authorised labs only. I break it, understand it, then fix it.
@@ -287,6 +383,12 @@ Cybersecurity isn't theory for me. I learn by doing — in authorised labs only.
 <p>
 <strong>My rule:</strong> If I can exploit it in the lab, I can defend it in real life.
 </p>
+</div>
+
+<div class="progress-wrap">
+<strong>🛡️ Cyber Shujaa Journey — In Progress</strong><br>
+<span style="font-size:.85rem; color:#66736a;">Security Analyst Track • USIU-Africa • Aug – Dec 2026</span>
+<div class="progress-bar"><div class="progress-fill"></div></div>
 </div>
 
 <div class="story-grid">
@@ -308,7 +410,7 @@ Cybersecurity isn't theory for me. I learn by doing — in authorised labs only.
 ## Chapter 05 — The Websites People Actually Use
 
 <div class="chapter">
-<p class="chapter-label">Web Development & Digital Communication</p>
+<p class="chapter-label">Web Development & Digital Communication • Chapter 05</p>
 <h3>Websites Are Not Brochures. They Are Services.</h3>
 <p>
 I build platforms that communicate, broadcast, and serve — not just sit online.
@@ -356,6 +458,11 @@ I build platforms that communicate, broadcast, and serve — not just sit online
 <p>
 If you are building something that needs to be <strong>secure, reliable and useful</strong> — let's talk.
 </p>
+
+<div class="next-chapter">
+<h3>⏭️ Next Chapter: Coming Soon</h3>
+<p>New labs. New builds. New lessons from Cyber Shujaa. This story is still being written — check back, or follow my labs on TryHackMe & Hack The Box.</p>
+</div>
 
 <div class="cta">
 <h2>Want To Build Something That Lasts?</h2>
