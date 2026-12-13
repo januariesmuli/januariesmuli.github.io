@@ -205,7 +205,7 @@ You can reach me through the following professional platforms and direct communi
 <div class="icon">in</div>
 <h3>LinkedIn</h3>
 <p>Connect with me professionally, explore my experience and follow my career journey.</p>
-<a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">
+<a href="https://www.linkedin.com/in/januaries-muli-029690247/" target="_blank" rel="noopener noreferrer">
 Visit LinkedIn Profile →
 </a>
 </div>
@@ -234,6 +234,24 @@ Send an Email →
 <p>Reach me directly for professional communication.</p>
 <a href="tel:+254793994571">
 +254 793 994 571 →
+</a>
+</div>
+
+<div class="contact-card">
+<div class="icon">🛡️</div>
+<h3>TryHackMe</h3>
+<p>Explore my cybersecurity learning journey, labs and hands-on security practice.</p>
+<a href="https://tryhackme.com/p/januariesmuli87?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=5e68833cbcd4&utm_source=copy&share_date=2026-12-13&sharerId=6a7c15b1864480167c025e7d" target="_blank" rel="noopener noreferrer">
+View TryHackMe Profile →
+</a>
+</div>
+
+<div class="contact-card">
+<div class="icon">📦</div>
+<h3>Hack The Box</h3>
+<p>Explore my Hack The Box Academy learning, modules and cybersecurity training.</p>
+<a href="https://academy.hackthebox.com/app/library/modules?tab=all" target="_blank" rel="noopener noreferrer">
+View Hack The Box →
 </a>
 </div>
 
