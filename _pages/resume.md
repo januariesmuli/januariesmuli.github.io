@@ -243,7 +243,6 @@ toc_icon: "user-tie"
 
 <h1>JANUARIES MULI</h1>
 
-
 <p>
 Web Developer | Systems Developer | Cybersecurity Enthusiast
 </p>
@@ -257,6 +256,7 @@ Web Developer | Systems Developer | Cybersecurity Enthusiast
 <div class="contact-links">
 <a href="mailto:januariesmuli87@gmail.com">✉ Contact Me</a>
 <a class="outline" href="tel:+254793994571">☎ +254 793 994 571</a>
+<a href="https://drive.google.com/file/d/18d_-suDq7lySGCAiEnozNufu1bYQ8JKf/view" target="_blank" rel="noopener">📄 View My Resume</a>
 </div>
 
 </div>
@@ -525,6 +525,8 @@ Developing a PHP and MySQL-based enterprise system for diocesan contribution man
 - User management and access control.
 - Audit logging and security features.
 
+[Visit Live ERP →](https://cdmerp.kesug.com/)
+
 </div>
 
 <div class="card project">
@@ -564,7 +566,6 @@ Practised cybersecurity techniques in authorized training environments.
 </div>
 
 </div>
-
 
 <!-- EDUCATION -->
 
@@ -614,7 +615,6 @@ Undertook professional cybersecurity training through the Cyber Shujaa Programme
 </div>
 
 </div>
-
 
 <div class="timeline-item">
 
@@ -710,6 +710,8 @@ Professional references are available upon request.
 I am passionate about technology, innovation and developing digital solutions that make a difference. I welcome professional networking, collaboration and opportunities in ICT, software development and cybersecurity.
 </p>
 
+<a href="https://drive.google.com/file/d/18d_-suDq7lySGCAiEnozNufu1bYQ8JKf/view" target="_blank" rel="noopener">📄 View My Resume</a>
+
 <a href="mailto:januariesmuli87@gmail.com">✉ Send Me an Email</a>
 
 <p style="margin-top:22px;">
@@ -718,4 +720,3 @@ Diocesan ICT Technician | Web Developer | Systems Developer | Cybersecurity Enth
 </p>
 
 </div>
-
